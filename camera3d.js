@@ -55,7 +55,7 @@ export const PARTS = {
   // lenses
   l12Zoom: { code: '12-100', name: 'Zoom ring', text: '12–100mm (24–200mm equiv), f/4 at every length. Zoom to 100mm and get close for near-macro.', learn: '12-100' },
   l12Focus: { code: '12-100', name: 'Focus ring + MF clutch', text: 'Pull the ring back toward the camera for instant manual focus with a distance scale. Set the hyperfocal distance and leave it.', learn: 'MF clutch' },
-  l12IS: { code: '12-100', name: 'IS switch (ON/OFF)', text: 'Turns the lens\'s own stabilizer on or off. Leave it ON handheld for Sync IS. On a tripod, turn it OFF along with S-IS Off in the camera.', learn: 'Sync IS' },
+  l12IS: { code: '12-100', name: 'IS switch (ON/OFF)', text: 'Turns the lens\'s own stabilizer on or off. Leave it ON handheld for Sync IS. On a tripod, turn it OFF along with S-IS Off in the camera.', learn: 'IS switch' },
   l12Hood: { code: '12-100', name: 'LH-76B petal hood', text: 'Blocks stray light and protects the front element. It reverses onto the lens for storage. With the 72mm CPL on, use the rubber hood screwed into the CPL instead.', learn: 'hood' },
   l12Fn: { code: '12-100', name: 'L-Fn button', text: 'Lens function button. AF Stop by default: holds focus while you recompose.', learn: 'L-Fn' },
   l12Front: { code: '12-100', name: 'Front element + 72mm thread', text: '72mm filter thread for the 72mm CPL. Screw the rubber hood into the CPL, or use the LH-76B hood. IP53 sealed with Sync IS.', learn: 'CPL' },

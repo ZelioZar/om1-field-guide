@@ -1,4 +1,4 @@
-const CACHE = 'om1-guide-718e7924a8';
+const CACHE = 'om1-guide-68051943eb';
 const FILES = ['./', './index.html', './manifest.webmanifest', './icon-180.png', './icon-192.png', './icon-512.png',
   './camera3d.js', './three.module.min.js', './OrbitControls.js'];
 self.addEventListener('install', e => {
