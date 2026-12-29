@@ -1,5 +1,6 @@
-const CACHE = 'om1-guide-3e42e69ed0';
-const FILES = ['./', './index.html', './manifest.webmanifest', './icon-180.png', './icon-192.png', './icon-512.png'];
+const CACHE = 'om1-guide-7ce218a59d';
+const FILES = ['./', './index.html', './manifest.webmanifest', './icon-180.png', './icon-192.png', './icon-512.png',
+  './camera3d.js', './three.module.min.js', './OrbitControls.js'];
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(FILES)).then(() => self.skipWaiting()));
 });
@@ -8,10 +9,10 @@ self.addEventListener('activate', e => {
     .then(() => self.clients.claim()));
 });
 self.addEventListener('fetch', e => {
-  if (e.request.method !== 'GET') return;
+  if (e.request.method !== 'GET' || new URL(e.request.url).origin !== location.origin) return;
   // Network first so updates arrive when there's signal; cache when offline.
   e.respondWith(
-    fetch(e.request).then(r => {
+    fetch(e.request.url, {cache: 'no-cache'}).then(r => {
       if (r.ok && new URL(e.request.url).origin === location.origin) {
         const copy = r.clone(); caches.open(CACHE).then(c => c.put(e.request, copy));
       }
